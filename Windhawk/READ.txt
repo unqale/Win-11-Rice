@@ -1,0 +1,4 @@
+if u want to use configs from mods folder
+first of all
+
+open windhawk -> explore -> download the mods from folder -> when u installed click details -> go advanced -> and there will be mod settings and paste the code to there and click save

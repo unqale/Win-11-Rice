@@ -1,0 +1,1 @@
+its dont have any config just if u installed open settins on the task bar -> open bloom settings -> appearance -> theme mode "Dark Transparent"

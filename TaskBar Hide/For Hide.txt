@@ -1,0 +1,1 @@
+to hide taskbar just install this .exe and run it "https://github.com/amnweb/thide"

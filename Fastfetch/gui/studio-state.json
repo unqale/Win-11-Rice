@@ -1,0 +1,35 @@
+{
+  "gallery": [
+    {
+      "path": "C:\\Users\\Unqaleee\\.config\\fastfetch\\pngs\\516701dbf3a3dfc874a4f43341d7ebcf.png",
+      "w": 28,
+      "h": 24
+    }
+  ],
+  "defaultImage": "C:\\Users\\Unqaleee\\.config\\fastfetch\\pngs\\516701dbf3a3dfc874a4f43341d7ebcf.png",
+  "galleryCols": 4,
+  "groups": {
+    "os": "#e04a3f",
+    "pkg": "#43c04a",
+    "term": "#e6c53c",
+    "cpu": "#4a9ce0",
+    "drv": "#c95ee0",
+    "title": "#e04a3f",
+    "accent": "#e04a3f"
+  },
+  "separator": " : ",
+  "boxStyle": "rounded",
+  "boxColor": "#e04a3f",
+  "colorsBlock": true,
+  "randomLogo": true,
+  "randomTheme": true,
+  "frequency": "every",
+  "logWidth": 28,
+  "logHeight": 24,
+  "boxWidth": 44,
+  "logoMode": "auto",
+  "redrawOnResize": true,
+  "cellW": 10,
+  "cellH": 20,
+  "cellSource": "default"
+}

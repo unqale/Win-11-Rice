@@ -1,0 +1,1 @@
+{"trailOpacity":50,"drawSpeed":29,"trailMs":25,"hideWhenFast":1,"hideSpeed":30,"pauseInFullscreen":1}

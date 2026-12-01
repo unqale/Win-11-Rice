@@ -1,0 +1,1 @@
+For theme use open settings on flow launcher -> appearance -> theme -> Blur Black "its default theme" and Backdrop type -> Acrylic

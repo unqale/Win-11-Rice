@@ -1,0 +1,5 @@
+﻿when  : 2026-12-01T19:55:23
+window: 120 x 30 cells
+room  : 69 columns, 29 rows
+drawn : picture (raw)
+cells : 28 x 24

@@ -1,0 +1,1 @@
+{"iconTheme":"Fluent Keys Night|themes/icons/niivu/Fluent%20Keys%20Night.zip","disableThumbnails":1,"allResourceRedirect":0,"themePaths[0]":"","redirectionResourcePaths[0].original":"","redirectionResourcePaths[0].redirect":"","themeFolder":""}

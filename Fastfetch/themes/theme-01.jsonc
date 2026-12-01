@@ -1,0 +1,116 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "display": {
+    "separator": " : ",
+    "key": {
+      "type": "both",
+      "paddingLeft": 1
+    }
+  },
+  "modules": [
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;224;74;63m\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\u001b[0m"
+    },
+    {
+      "type": "chassis",
+      "key": "Chassis",
+      "format": "{2} {3}",
+      "keyColor": "#e04a3f"
+    },
+    {
+      "type": "os",
+      "key": "OS",
+      "format": "{2}",
+      "keyColor": "#e04a3f"
+    },
+    {
+      "type": "kernel",
+      "key": "Kernel",
+      "format": "{2}",
+      "keyColor": "#e04a3f"
+    },
+    {
+      "type": "packages",
+      "key": "Packages",
+      "keyColor": "#43c04a"
+    },
+    {
+      "type": "display",
+      "key": "Display",
+      "format": "{1}x{2} @ {3}Hz [{7}]",
+      "keyColor": "#43c04a"
+    },
+    {
+      "type": "terminal",
+      "key": "Terminal",
+      "keyColor": "#e6c53c"
+    },
+    {
+      "type": "wm",
+      "key": "WM",
+      "format": "{2}",
+      "keyColor": "#e6c53c"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;224;74;63m\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\u001b[0m"
+    },
+    "break",
+    {
+      "type": "title",
+      "key": " ",
+      "format": "{6} {7} {8}",
+      "keyColor": "#e04a3f"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;224;74;63m\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\u001b[0m"
+    },
+    {
+      "type": "cpu",
+      "format": "{1}",
+      "key": "CPU",
+      "keyColor": "#4a9ce0"
+    },
+    {
+      "type": "gpu",
+      "format": "{2}",
+      "key": "GPU",
+      "keyColor": "#4a9ce0"
+    },
+    {
+      "type": "gpu",
+      "format": "{3}",
+      "key": "GPU Driver",
+      "keyColor": "#c95ee0"
+    },
+    {
+      "type": "memory",
+      "key": "Memory",
+      "keyColor": "#c95ee0"
+    },
+    {
+      "type": "disk",
+      "key": "OS Age",
+      "folders": "/",
+      "keyColor": "#c95ee0",
+      "format": "{days} days"
+    },
+    {
+      "type": "uptime",
+      "key": "Uptime",
+      "keyColor": "#c95ee0"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;224;74;63m\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\u001b[0m"
+    },
+    {
+      "type": "colors",
+      "paddingLeft": 2,
+      "symbol": "circle"
+    },
+    "break"
+  ]
+}
