@@ -59,7 +59,6 @@ The setup is built around several applications, each serving a different purpose
 |:--|:--|
 | Cursor | Custom mouse cursor theme and settings. |
 | Windhawk | Windows system and application modifications. |
-| File Explorer | File Explorer customization and tweaks. |
 
 ### ⌨️ Terminal & Development
 
@@ -101,9 +100,6 @@ Personal shell and terminal configurations, including appearance and command-lin
 ### Cursor
 Custom mouse cursor files and related installation resources.
 
-### File Explorer
-Windows File Explorer modifications and appearance-related customizations.
-
 ---
 
 ## 📂 Repository Structure
@@ -113,17 +109,12 @@ Win-11-Rice/
 │
 ├── Cava/
 ├── Cursor/
-├── Discord/
 ├── Fastfetch/
-├── File Explorer/
 ├── Flow Launcher/
 ├── GlazeWM/
-├── Komorebi/
-├── OBS/
 ├── PowerShell/
 ├── Screenshots/
 ├── Terminal/
-├── VSCode/
 ├── Windhawk/
 ├── YASB/
 │
