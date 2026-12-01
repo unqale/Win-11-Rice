@@ -53,6 +53,7 @@ The setup is built around several applications, each serving a different purpose
 | [YASB](https://github.com/amnweb/yasb) | Customizable status bar and desktop widgets. |
 | [GlazeWM](https://github.com/glzr-io/glazewm) | Tiling window manager for Windows. |
 | [Flow Launcher](https://www.flowlauncher.com/) | Fast application launcher and search utility. |
+| [THide](https://github.com/amnweb/thide) | Lightweight utility for hiding and showing the Windows taskbar. |
 
 ### 🎨 Appearance & Customization
 
@@ -76,32 +77,47 @@ The setup is built around several applications, each serving a different purpose
 ## ⚙️ Application Details
 
 ### YASB
+
 A customizable Windows status bar with widgets, system information and quick access to useful controls.
 
 The included configuration contains my personal layout and widget settings.
 
 ### GlazeWM
+
 A tiling window manager designed to organize application windows through keyboard shortcuts and automatic layouts.
 
 ### Windhawk
+
 A customization platform that allows Windows components and applications to be modified through individual mods.
 
 ### Flow Launcher
+
 A lightweight launcher that provides quick access to applications, files and searches.
 
+### THide
+
+A lightweight Windows utility for hiding and showing the taskbar.
+
+THide provides convenient taskbar visibility controls through its system tray interface and command-line support. It is useful for creating a cleaner desktop environment, especially when using a customized status bar such as YASB.
+
 ### Fastfetch
+
 A command-line system information tool used to display hardware and operating system details in a clean terminal layout.
 
 ### Fastfetch Studio
+
 A tool for customizing the visual appearance of Fastfetch in the terminal.
 
 ### Cava
+
 A terminal-based audio visualizer that displays audio frequencies in real time.
 
 ### PowerShell & Windows Terminal
+
 Personal shell and terminal configurations, including appearance and command-line environment settings.
 
 ### Cursor
+
 Custom mouse cursor files and related installation resources.
 
 ---
@@ -169,6 +185,8 @@ Check for `READ.txt`, `For ... .txt` and other included text files. Follow their
 **5. Install the required application**
 
 Download and install the original application from its official website or repository.
+
+For THide, visit the [official GitHub repository](https://github.com/amnweb/thide) and download the latest available release.
 
 **6. Apply the configuration**
 
