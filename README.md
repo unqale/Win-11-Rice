@@ -33,11 +33,12 @@ The purpose of this project is to share my setup, document the tools behind it a
 - [Desktop Environment](#-desktop-environment)
 - [Appearance & Customization](#-appearance--customization)
 - [Terminal & Development](#-terminal--development)
-- [Other Applications](#-other-applications)
+- [Application Details](#-application-details)
 - [Repository Structure](#-repository-structure)
+- [Important Notice](#-important-notice)
 - [Installation](#-installation)
 - [Notes](#-notes)
-- [Credits](#-credits)
+- [Credits](#credits)
 
 ---
 
@@ -67,7 +68,7 @@ The setup is built around several applications, each serving a different purpose
 | [Windows Terminal](https://github.com/microsoft/terminal) | Terminal appearance and configuration. |
 | PowerShell | Shell profile and prompt customization. |
 | [Fastfetch](https://github.com/fastfetch-cli/fastfetch) | System information displayed in the terminal. |
-| [Fastfetch Studio](https://github.com/Kirisos-Guna/FastFetchStudio) | Image displayed in the terminal. |
+| [Fastfetch Studio](https://github.com/Kirisos-Guna/FastFetchStudio) | Image customization for terminal displays. |
 | [Cava](https://github.com/karlstav/cava) | Audio visualizer for the terminal. |
 
 ---
@@ -90,6 +91,9 @@ A lightweight launcher that provides quick access to applications, files and sea
 
 ### Fastfetch
 A command-line system information tool used to display hardware and operating system details in a clean terminal layout.
+
+### Fastfetch Studio
+A tool for customizing the visual appearance of Fastfetch in the terminal.
 
 ### Cava
 A terminal-based audio visualizer that displays audio frequencies in real time.
@@ -123,6 +127,21 @@ Win-11-Rice/
 
 ---
 
+## ⚠️ Important Notice
+
+**Before installing or applying anything from this repository, make sure to read the included `.txt` instruction files.**
+
+Some folders contain files such as `READ.txt`, `For ... .txt` or other text documents with important information.
+
+- `READ.txt` files may contain general installation instructions and configuration details.
+- `For ... .txt` files may contain specific instructions, requirements or warnings for particular files.
+- Some configurations may require additional steps before they can be applied.
+- Do not skip these instructions or copy files without checking their corresponding notes first.
+
+**Always read the instructions inside each folder before applying its contents.**
+
+---
+
 ## 🚀 Installation
 
 You can use the configurations in this repository to recreate parts of my setup or customize your own Windows environment.
@@ -143,11 +162,15 @@ cd Win-11-Rice
 
 Navigate to the folder of the application you want to configure.
 
-**4. Install the required application**
+**4. Read the instructions**
+
+Check for `READ.txt`, `For ... .txt` and other included text files. Follow their instructions before proceeding.
+
+**5. Install the required application**
 
 Download and install the original application from its official website or repository.
 
-**5. Apply the configuration**
+**6. Apply the configuration**
 
 Follow the instructions included in the relevant folder. Back up your existing configuration before replacing any files.
 
@@ -159,8 +182,8 @@ Follow the instructions included in the relevant folder. Back up your existing c
 - Not every configuration is required. You can use individual components separately.
 - Some applications may require additional dependencies or extensions.
 - File paths and settings may need to be adjusted for your system.
-- GlazeWM and Komorebi are alternative window managers. You generally only need one of them.
 - Always back up your existing files before applying modifications.
+- Read all folder-specific instructions before installing or modifying anything.
 
 ---
 
