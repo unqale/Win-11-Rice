@@ -15,7 +15,7 @@ A minimal and aesthetic Windows 11 customization setup.
 | App Launcher | [Flow Launcher](https://github.com/Flow-Launcher/Flow.Launcher) |
 | Audio Visualizer | [Cava](https://github.com/karlstav/cava) |
 | Terminal | Windows Terminal |
-| Fonts | JetBrainsMono Nerd Font Mono |
+| Fonts | [JetbrainsMono Nerd Font Mono](https://github.com/ryanoasis/nerd-fonts/releases/latest/download/JetBrainsMono.zip) | |
 | OS | Windows 11 |
 
 ### Other
