@@ -6,9 +6,7 @@ The goal of this project is to share my setup, make the configurations accessibl
 
 ## Setup Preview
 
-[![Windows 11 Rice Setup](https://img.youtube.com/vi/Tz6ngQUF_58/maxresdefault.jpg)](https://youtu.be/Tz6ngQUF_58)
-
-[Watch the full setup video](https://youtu.be/Tz6ngQUF_58)
+[Watch the full showcase video](https://youtu.be/Tz6ngQUF_58)
 
 ---
 
