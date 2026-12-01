@@ -1,0 +1,1 @@
+make sure u changed some path on config files else wont work some features
