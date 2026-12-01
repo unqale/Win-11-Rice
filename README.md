@@ -30,10 +30,10 @@ The purpose of this project is to share my setup, document the tools behind it a
 
 - [About](#-about)
 - [Applications](#-applications)
-  - [Desktop Environment](#-desktop-environment)
-  - [Appearance & Customization](#-appearance--customization)
-  - [Terminal & Development](#-terminal--development)
-  - [Other Applications](#-other-applications)
+- [Desktop Environment](#-desktop-environment)
+- [Appearance & Customization](#-appearance--customization)
+- [Terminal & Development](#-terminal--development)
+- [Other Applications](#-other-applications)
 - [Repository Structure](#-repository-structure)
 - [Installation](#-installation)
 - [Notes](#-notes)
@@ -51,7 +51,6 @@ The setup is built around several applications, each serving a different purpose
 |:--|:--|
 | [YASB](https://github.com/amnweb/yasb) | Customizable status bar and desktop widgets. |
 | [GlazeWM](https://github.com/glzr-io/glazewm) | Tiling window manager for Windows. |
-| [Komorebi](https://github.com/LGUG2Z/komorebi) | Advanced tiling window manager. |
 | [Flow Launcher](https://www.flowlauncher.com/) | Fast application launcher and search utility. |
 
 ### 🎨 Appearance & Customization
@@ -59,7 +58,6 @@ The setup is built around several applications, each serving a different purpose
 | Application | Description |
 |:--|:--|
 | Cursor | Custom mouse cursor theme and settings. |
-| Discord | Personal Discord interface customization. |
 | Windhawk | Windows system and application modifications. |
 | File Explorer | File Explorer customization and tweaks. |
 
@@ -70,14 +68,8 @@ The setup is built around several applications, each serving a different purpose
 | [Windows Terminal](https://github.com/microsoft/terminal) | Terminal appearance and configuration. |
 | PowerShell | Shell profile and prompt customization. |
 | [Fastfetch](https://github.com/fastfetch-cli/fastfetch) | System information displayed in the terminal. |
+| [Fastfetch Studio](https://github.com/Kirisos-Guna/FastFetchStudio) | Image displayed in the terminal. |
 | [Cava](https://github.com/karlstav/cava) | Audio visualizer for the terminal. |
-| [Visual Studio Code](https://code.visualstudio.com/) | Editor settings and customization. |
-
-### 🧰 Other Applications
-
-| Application | Description |
-|:--|:--|
-| [OBS Studio](https://obsproject.com/) | Recording and streaming configuration. |
 
 ---
 
@@ -90,9 +82,6 @@ The included configuration contains my personal layout and widget settings.
 
 ### GlazeWM
 A tiling window manager designed to organize application windows through keyboard shortcuts and automatic layouts.
-
-### Komorebi
-A powerful tiling window manager with advanced window organization and workspace management.
 
 ### Windhawk
 A customization platform that allows Windows components and applications to be modified through individual mods.
@@ -109,20 +98,11 @@ A terminal-based audio visualizer that displays audio frequencies in real time.
 ### PowerShell & Windows Terminal
 Personal shell and terminal configurations, including appearance and command-line environment settings.
 
-### Discord
-Personal interface and theme customization files.
-
 ### Cursor
 Custom mouse cursor files and related installation resources.
 
 ### File Explorer
 Windows File Explorer modifications and appearance-related customizations.
-
-### Visual Studio Code
-Editor configuration and personal development environment settings.
-
-### OBS Studio
-Personal OBS Studio configuration and related files.
 
 ---
 
